@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Edad Simple</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <div class="container">
+        <div class="calculator-card">
+            <h1>Calculadora de Edad</h1>
+            <p class="subtitle">Ingresa tu fecha de nacimiento</p>
+            
+            <form id="ageForm" class="age-form">
+                <div class="form-group">
+                    <label for="birthDate">Fecha de nacimiento:</label>
+                    <input type="date" id="birthDate" class="date-input" max="">
+                    <div id="dateError" class="error-message"></div>
+                </div>
+                
+                <button type="submit" class="calculate-btn">
+                    Calcular Edad
+                </button>
+            </form>
+            
+            <div id="result" class="result-container">
+                <div class="result-content">
+                    <span class="result-label">Tu edad es:</span>
+                    <span id="ageResult" class="age-result">-</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
